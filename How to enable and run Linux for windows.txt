@@ -1,0 +1,11 @@
+How to enable and run Linux for windows system:
+1) Enable developer tools from Settings
+2)Enable Windows subsystem option from Control Panel Programs
+3) Open cmd in admin mode and run the below commands:
+	dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+4)Once it has been enabled, install WSL by entering the following command or Command-Prompt:
+	wsl --install
+5) set the default version of wsl to 2 by  following commnd:
+	 wsl --set-default-version 2
+6) Once installed Ubuntu can be launched my using below command:
+	'wsl.exe -d Ubuntu'
